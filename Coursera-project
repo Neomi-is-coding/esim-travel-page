@@ -1,0 +1,59 @@
+!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>GlobalConnect eSIM - Conectividad para tus Viajes</title>
+</head>
+<body>
+    <header><h1>GlobalConnect eSIM</h1>
+        <p>Tu internet internacional sin complicaciones y sin cambiar de tarjeta física.</p>
+    </header>
+    <main>
+        <section><h2>Nuestros Planes de Datos</h2>
+            <p>Elige el paquet que se acomode a tus necesidades.</p>
+            <ul>
+                <li><strong>Plan Diario:</strong> $1 por día (Ideal para escalas o viajes relámpago)</li>
+                <li><strong>Plan Semanal:</strong> $10 por semana (Perfecto para vacaciones cortas)</li>
+                <li><strong>Plan Mensual:</strong> $25 por mes (La mejor opción para nómadas digitales)</li>
+            </ul>
+        </section>
+        <section>
+            <h2>Destinos Disponibles en Asia</h2>
+            <p>Ofrecemos cobertura de alta velocidad en los países más populares de la región:</p>
+            <div>class="galeria-destinos">
+                <figure>
+                    <img src="https://images.unsplash.com/photo-1503899036084-c55cdd92da26?auto=format&fit=crop&w=400&q=80"
+                        alt="Calle iluminada de noche con carteles de neón en Tokio, Japón">
+                <figcaption>Japón &amp; Corea del Sur</figcaption>
+                </figure>
+                
+                <figure>
+                    <img src="https://images.unsplash.com/photo-1508672019048-805c876b67e2?auto=format&fit=crop&w=400&q=80"
+                        alt="Gran Muralla China serpenteando entre las montañas bajo un cielo despejado">
+                    <figcaption>China</figcaption>
+                </figure>
+                
+                <figure>
+                    <img src="https://images.unsplash.com/photo-1528181304800-259b08848526?auto=format&fit=crop&w=400&q=80"
+                        alt="Templo budista tradicional con detalles dorados rodeado de palmeras en Tailandia">
+                    <figcaption>Tailandia</figcaption>
+                </figure>
+                </div>
+                </section>
+                
+                <section>
+                    <h2>Guia de confirguracion</h2>
+                    <p>Preparar tu telefono para el Viaje es super sencillo y aqui te dejamos los pasos. </p>
+
+                <p>Para ver el tutorial detallado paso a paso, haz clic en nuestro recurso externo:
+                    <a href="https://www.youtube.com/watch?v=dQw4w9WgXcQ" target="_blank" rel="noopener">como activar tu esimcard antes
+                        del viaje</a>.
+                </p>
+                </section>
+                </main>
+
+                <footer><p>&copy; 2026 GlobalConnect eSIM. Servicio de conectividad global para viajeros. Todos los derechos reservados.</p>
+                </footer>
+</body>
+</html>
